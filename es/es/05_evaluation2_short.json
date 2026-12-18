@@ -1,0 +1,4026 @@
+{
+  "language_pair": "es-en",
+  "generated_file": "/content/drive/MyDrive/cs_pipeline/es/04_generated2_short.jsonl",
+  "valid_only": false,
+  "saer_form_term": true,
+  "n_sentences": 500,
+  "ids": [
+    34,
+    87,
+    329,
+    334,
+    368,
+    445,
+    462,
+    489,
+    514,
+    628,
+    1158,
+    1240,
+    1268,
+    1316,
+    1376,
+    1386,
+    1400,
+    1436,
+    1437,
+    1443,
+    1500,
+    1707,
+    2445,
+    2808,
+    2830,
+    2833,
+    2861,
+    2880,
+    2992,
+    3181,
+    3609,
+    3785,
+    3912,
+    3970,
+    4028,
+    4109,
+    4136,
+    4257,
+    4422,
+    4512,
+    4565,
+    4760,
+    4910,
+    4957,
+    4994,
+    5031,
+    5128,
+    5183,
+    5186,
+    5227,
+    5240,
+    5259,
+    5264,
+    5297,
+    5340,
+    5347,
+    5385,
+    5393,
+    5397,
+    5404,
+    5566,
+    5708,
+    5827,
+    5856,
+    6065,
+    6097,
+    6099,
+    6227,
+    6234,
+    6752,
+    6809,
+    6860,
+    6883,
+    6917,
+    6941,
+    7012,
+    7097,
+    7146,
+    7275,
+    7292,
+    7300,
+    7477,
+    7514,
+    7586,
+    7607,
+    7608,
+    7648,
+    7789,
+    7845,
+    7873,
+    7884,
+    7910,
+    7911,
+    7975,
+    8096,
+    8099,
+    8264,
+    8265,
+    8296,
+    8301,
+    8317,
+    8354,
+    8418,
+    8419,
+    8502,
+    8570,
+    8598,
+    8629,
+    8679,
+    8721,
+    8805,
+    8847,
+    8851,
+    8899,
+    8912,
+    8920,
+    8941,
+    8981,
+    9019,
+    9054,
+    9101,
+    9139,
+    9152,
+    9154,
+    9170,
+    9192,
+    9225,
+    9326,
+    9384,
+    9392,
+    9459,
+    10261,
+    10341,
+    10356,
+    10366,
+    10367,
+    10375,
+    10389,
+    10438,
+    10449,
+    10464,
+    10488,
+    10497,
+    10539,
+    10712,
+    10735,
+    10741,
+    10757,
+    10770,
+    10834,
+    10850,
+    11060,
+    11146,
+    11154,
+    11167,
+    11286,
+    11297,
+    11315,
+    11327,
+    11370,
+    11399,
+    11466,
+    11519,
+    11528,
+    11573,
+    11628,
+    11650,
+    11750,
+    11821,
+    11822,
+    11827,
+    11845,
+    12024,
+    12031,
+    12047,
+    12069,
+    12071,
+    12091,
+    12097,
+    12131,
+    12146,
+    12200,
+    12229,
+    12288,
+    12301,
+    12395,
+    12441,
+    12554,
+    12556,
+    12652,
+    12699,
+    12712,
+    12753,
+    12774,
+    12794,
+    12840,
+    12866,
+    12869,
+    12878,
+    12885,
+    12892,
+    12903,
+    12904,
+    12908,
+    12909,
+    12914,
+    12915,
+    12916,
+    12921,
+    12923,
+    12925,
+    12938,
+    12942,
+    12943,
+    12945,
+    12951,
+    12955,
+    12962,
+    12965,
+    12966,
+    12969,
+    12973,
+    12974,
+    12979,
+    12988,
+    13000,
+    13005,
+    13007,
+    13023,
+    13029,
+    13033,
+    13039,
+    13057,
+    13059,
+    13072,
+    13084,
+    13094,
+    13117,
+    13119,
+    13120,
+    13135,
+    13137,
+    13143,
+    13151,
+    13156,
+    13158,
+    13181,
+    13182,
+    13194,
+    13205,
+    13218,
+    13226,
+    13231,
+    13233,
+    13254,
+    13283,
+    13288,
+    13294,
+    13298,
+    13314,
+    13343,
+    13363,
+    13399,
+    13400,
+    13417,
+    13424,
+    13427,
+    13450,
+    13456,
+    13469,
+    13487,
+    13489,
+    13509,
+    13526,
+    13528,
+    13578,
+    13595,
+    13598,
+    13625,
+    13631,
+    13633,
+    13636,
+    13641,
+    13648,
+    13649,
+    13663,
+    13665,
+    13667,
+    13669,
+    13671,
+    13680,
+    13687,
+    13688,
+    13694,
+    13700,
+    13705,
+    13708,
+    13709,
+    13727,
+    13730,
+    13739,
+    13746,
+    13749,
+    13760,
+    13766,
+    13788,
+    13793,
+    13822,
+    13851,
+    13873,
+    13902,
+    13909,
+    13930,
+    13946,
+    13961,
+    13987,
+    13998,
+    14005,
+    14021,
+    14022,
+    14059,
+    14068,
+    14080,
+    14081,
+    14082,
+    14091,
+    14109,
+    14137,
+    14162,
+    14171,
+    14178,
+    14197,
+    14203,
+    14214,
+    14222,
+    14224,
+    14243,
+    14249,
+    14250,
+    14254,
+    14266,
+    14267,
+    14271,
+    14272,
+    14278,
+    14282,
+    14289,
+    14299,
+    14300,
+    14310,
+    14311,
+    14322,
+    14327,
+    14335,
+    14351,
+    14355,
+    14357,
+    14362,
+    14378,
+    14379,
+    14395,
+    14407,
+    14415,
+    14424,
+    14426,
+    14444,
+    14450,
+    14467,
+    14469,
+    14516,
+    14528,
+    14539,
+    14547,
+    14548,
+    14551,
+    14555,
+    14557,
+    14561,
+    14567,
+    14582,
+    14587,
+    14604,
+    14625,
+    14627,
+    14640,
+    14643,
+    14647,
+    14693,
+    14707,
+    14717,
+    14724,
+    14728,
+    14731,
+    14737,
+    14747,
+    14748,
+    14752,
+    14753,
+    14766,
+    14768,
+    14779,
+    14823,
+    14847,
+    14912,
+    14997,
+    15128,
+    15130,
+    15133,
+    15142,
+    15143,
+    15146,
+    15147,
+    15148,
+    15151,
+    15157,
+    15159,
+    15173,
+    15174,
+    15175,
+    15177,
+    15184,
+    15215,
+    15216,
+    15218,
+    15219,
+    15220,
+    15223,
+    15231,
+    15757,
+    15773,
+    15776,
+    15779,
+    15787,
+    15790,
+    15848,
+    16686,
+    16701,
+    16714,
+    16732,
+    16841,
+    17601,
+    17606,
+    17623,
+    17630,
+    17644,
+    17660,
+    17664,
+    17668,
+    17672,
+    17675,
+    17691,
+    17701,
+    17711,
+    17737,
+    17742,
+    17752,
+    17754,
+    17758,
+    17763,
+    17765,
+    17887,
+    17919,
+    17972,
+    17983,
+    18046,
+    18080,
+    18088,
+    18113,
+    18171,
+    18894,
+    18905,
+    18917,
+    18920,
+    18921,
+    18922,
+    18926,
+    18949,
+    18956,
+    19191,
+    19213,
+    19249,
+    19270,
+    19280,
+    19298,
+    19373,
+    19843,
+    19893,
+    19904,
+    19970,
+    19988,
+    20012,
+    20022,
+    20058,
+    20061,
+    20069,
+    20080,
+    20088,
+    20565,
+    20665,
+    20742
+  ],
+  "original": {
+    "cmi": 29.964038199999997,
+    "spf": 0.44451898
+  },
+  "conditions": {
+    "Generated": {
+      "cmi": 0.0,
+      "cmi_diff": -29.964038199999997,
+      "spf": 0.0,
+      "spf_diff": -0.44451898,
+      "saer": 0.7394857231641572
+    }
+  },
+  "per_sentence": {
+    "Generated": [
+      {
+        "id": 34,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0116598010063171
+      },
+      {
+        "id": 87,
+        "sentence": "Today I feel well, sir.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5940691530704498
+      },
+      {
+        "id": 329,
+        "sentence": "En realidad, sí jajaja :).",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5456319451332092
+      },
+      {
+        "id": 334,
+        "sentence": "- 'go' <-> 'a' (self_logprob: -1.4499",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.1320884823799133
+      },
+      {
+        "id": 368,
+        "sentence": "Y al río Whiskey, jaja.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5703353822231293
+      },
+      {
+        "id": 445,
+        "sentence": "Ya me voy, adiós.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4573094844818115
+      },
+      {
+        "id": 462,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9154662787914276
+      },
+      {
+        "id": 489,
+        "sentence": "Yo ando sin alcohol :)))",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4021740436553955
+      },
+      {
+        "id": 514,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9585067927837372
+      },
+      {
+        "id": 628,
+        "sentence": "Estoy para llorar :'( jajaja",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5323193311691284
+      },
+      {
+        "id": 1158,
+        "sentence": "hahahaha me dos.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.26205317179361975
+      },
+      {
+        "id": 1240,
+        "sentence": "Wow, tu sincronización...!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5316860377788544
+      },
+      {
+        "id": 1268,
+        "sentence": "¿Qué clase da mierda?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6283830106258392
+      },
+      {
+        "id": 1316,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9654839336872101
+      },
+      {
+        "id": 1376,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9775553941726685
+      },
+      {
+        "id": 1386,
+        "sentence": "Isabella no tiene celos de hun...",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3986971577008565
+      },
+      {
+        "id": 1400,
+        "sentence": "Es mi espíritu animal.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.44263404607772827
+      },
+      {
+        "id": 1436,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9142040014266968
+      },
+      {
+        "id": 1437,
+        "sentence": "¿Lorde habla qué?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.44340371489524844
+      },
+      {
+        "id": 1443,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9114072024822235
+      },
+      {
+        "id": 1500,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9391051828861237
+      },
+      {
+        "id": 1707,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9406547844409943
+      },
+      {
+        "id": 2445,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.00471693277359
+      },
+      {
+        "id": 2808,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9965721368789673
+      },
+      {
+        "id": 2830,
+        "sentence": "Búscalo sin dudar 😱",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7118267714977264
+      },
+      {
+        "id": 2833,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9802298247814178
+      },
+      {
+        "id": 2861,
+        "sentence": "Mi cumpleaños es primero 😡",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2092761814594269
+      },
+      {
+        "id": 2880,
+        "sentence": "Encontré a mi papá :;)",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.415227347612381
+      },
+      {
+        "id": 2992,
+        "sentence": "fan de ti ❤",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.12547520399093628
+      },
+      {
+        "id": 3181,
+        "sentence": "In today's vlog ...",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4413632707936423
+      },
+      {
+        "id": 3609,
+        "sentence": "De nada, bebés.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.40552046298980715
+      },
+      {
+        "id": 3785,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9968927502632141
+      },
+      {
+        "id": 3912,
+        "sentence": "Tío Misión INSTAGRAM",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5239156484603882
+      },
+      {
+        "id": 3970,
+        "sentence": "Cierro el canal Challenge.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.36634331941604614
+      },
+      {
+        "id": 4028,
+        "sentence": "¡Qué maravilloso GIF 😂!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.555703192949295
+      },
+      {
+        "id": 4109,
+        "sentence": "¿Haces snaps mientras duermes?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.41040366888046265
+      },
+      {
+        "id": 4136,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9204835593700409
+      },
+      {
+        "id": 4257,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9384686350822449
+      },
+      {
+        "id": 4422,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0073437690734863
+      },
+      {
+        "id": 4512,
+        "sentence": "Nuestra relación tenía que ser secreta.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3623476028442383
+      },
+      {
+        "id": 4565,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9293630123138428
+      },
+      {
+        "id": 4760,
+        "sentence": "Somos unas \"outsiders\".",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.412706991036733
+      },
+      {
+        "id": 4910,
+        "sentence": "Esas capturas de pantalla de Snapchat mano...",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5448285043239594
+      },
+      {
+        "id": 4957,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9192821979522705
+      },
+      {
+        "id": 4994,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9477365016937256
+      },
+      {
+        "id": 5031,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9253203868865967
+      },
+      {
+        "id": 5128,
+        "sentence": "La notificación llegó.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5926920771598816
+      },
+      {
+        "id": 5183,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9226042032241821
+      },
+      {
+        "id": 5186,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9423756301403046
+      },
+      {
+        "id": 5227,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9966819584369659
+      },
+      {
+        "id": 5240,
+        "sentence": "Le would the MVP a Robertson.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.57965030840465
+      },
+      {
+        "id": 5259,
+        "sentence": "It focuses on its flow.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6047315299510956
+      },
+      {
+        "id": 5264,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9151411056518555
+      },
+      {
+        "id": 5297,
+        "sentence": "¿Mejor? ¿Estás drogado?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6339058876037598
+      },
+      {
+        "id": 5340,
+        "sentence": "-",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9220593571662903
+      },
+      {
+        "id": 5347,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9049091637134552
+      },
+      {
+        "id": 5385,
+        "sentence": "Esta es cierta 🙈",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.29966471791267396
+      },
+      {
+        "id": 5393,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9980699717998505
+      },
+      {
+        "id": 5397,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9716226756572723
+      },
+      {
+        "id": 5404,
+        "sentence": "Viviendo chill como se supone.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2615711212158203
+      },
+      {
+        "id": 5566,
+        "sentence": "Deja el odio ja.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7111589908599854
+      },
+      {
+        "id": 5708,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9111918210983276
+      },
+      {
+        "id": 5827,
+        "sentence": "Cálculo es divertido :).",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.605881929397583
+      },
+      {
+        "id": 5856,
+        "sentence": "Deja el espectáculo.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4268641670544942
+      },
+      {
+        "id": 6065,
+        "sentence": "Maybe it will lleg tomorrow.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7712808847427368
+      },
+      {
+        "id": 6097,
+        "sentence": "Me fui de la universidad :(.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3426162898540497
+      },
+      {
+        "id": 6099,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9914839565753937
+      },
+      {
+        "id": 6227,
+        "sentence": "Justin B acústico es mejor.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.235521537065506
+      },
+      {
+        "id": 6234,
+        "sentence": "Ese espectáculo es de otro mundo 🔥",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7849332451820373
+      },
+      {
+        "id": 6752,
+        "sentence": "Una vista de nuestra Blusa Violeta",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.12061988313992818
+      },
+      {
+        "id": 6809,
+        "sentence": "Te faltaron los comentarios sobre el fútbol.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.49593640367190045
+      },
+      {
+        "id": 6860,
+        "sentence": "I want dips from la Hacienda.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5080796718597412
+      },
+      {
+        "id": 6883,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9740581810474396
+      },
+      {
+        "id": 6917,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9281772971153259
+      },
+      {
+        "id": 6941,
+        "sentence": "Lo entiendo jajaja",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4186300039291382
+      },
+      {
+        "id": 7012,
+        "sentence": "¿Qué tiene de fresco?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4946831365426381
+      },
+      {
+        "id": 7097,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9932115077972412
+      },
+      {
+        "id": 7146,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.000735580921173
+      },
+      {
+        "id": 7275,
+        "sentence": "Sé pero de todos modos 😂",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5309041440486908
+      },
+      {
+        "id": 7292,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9556649029254913
+      },
+      {
+        "id": 7300,
+        "sentence": "pero con discreción",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.35168718099594115
+      },
+      {
+        "id": 7477,
+        "sentence": "Tengo sentimientos encontrados y todo.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4904579758644104
+      },
+      {
+        "id": 7514,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9076440632343292
+      },
+      {
+        "id": 7586,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9823702275753021
+      },
+      {
+        "id": 7607,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9375811517238617
+      },
+      {
+        "id": 7608,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9591602981090546
+      },
+      {
+        "id": 7648,
+        "sentence": "Anda que lindo 😭",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2775963068008423
+      },
+      {
+        "id": 7789,
+        "sentence": "me too finalmente",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2697906494140625
+      },
+      {
+        "id": 7845,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9871122241020203
+      },
+      {
+        "id": 7873,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9068118929862976
+      },
+      {
+        "id": 7884,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9347630739212036
+      },
+      {
+        "id": 7910,
+        "sentence": "¿Estás en la universidad?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.45434345602989196
+      },
+      {
+        "id": 7911,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.937957227230072
+      },
+      {
+        "id": 7975,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9499857425689697
+      },
+      {
+        "id": 8096,
+        "sentence": "Mis galanes de estilo por ...",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.30774417519569397
+      },
+      {
+        "id": 8099,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9417703151702881
+      },
+      {
+        "id": 8264,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9245587587356567
+      },
+      {
+        "id": 8265,
+        "sentence": "Siempre siem y buena vib.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4976276954015096
+      },
+      {
+        "id": 8296,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.925287127494812
+      },
+      {
+        "id": 8301,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9868791997432709
+      },
+      {
+        "id": 8317,
+        "sentence": "Gracias por la excelente entrevista ...",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.24775946140289307
+      },
+      {
+        "id": 8354,
+        "sentence": "hermosa 💋💋 feliz viernes 💋",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5199873745441437
+      },
+      {
+        "id": 8418,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.937627375125885
+      },
+      {
+        "id": 8419,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9742904603481293
+      },
+      {
+        "id": 8502,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9292622208595276
+      },
+      {
+        "id": 8570,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9665990173816681
+      },
+      {
+        "id": 8598,
+        "sentence": "Gracias, bella amiga.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.411796510219574
+      },
+      {
+        "id": 8629,
+        "sentence": ": bella en estilo por\" vestido",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.30250823497772217
+      },
+      {
+        "id": 8679,
+        "sentence": "Lanzar ideas desde el corazón...",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5205670595169067
+      },
+      {
+        "id": 8721,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9458807706832886
+      },
+      {
+        "id": 8805,
+        "sentence": "Ya listo para cantar en el escenario",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.47911196521350313
+      },
+      {
+        "id": 8847,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9902185499668121
+      },
+      {
+        "id": 8851,
+        "sentence": "y el equipo...",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.29082784056663513
+      },
+      {
+        "id": 8899,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0032689571380615
+      },
+      {
+        "id": 8912,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9324244856834412
+      },
+      {
+        "id": 8920,
+        "sentence": "Hola, esa es una conexión francesa.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6307652592658997
+      },
+      {
+        "id": 8941,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9374397993087769
+      },
+      {
+        "id": 8981,
+        "sentence": "¡En la República Dominicana, bebé! → In the Dominican Republic baby!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8523370623588562
+      },
+      {
+        "id": 9019,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.940701961517334
+      },
+      {
+        "id": 9054,
+        "sentence": "¡Feliz en mi nuevo viaje! 🚌",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.32025203108787537
+      },
+      {
+        "id": 9101,
+        "sentence": "Feliz cumpleaños, os queremos. .",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7523908913135529
+      },
+      {
+        "id": 9139,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9032780528068542
+      },
+      {
+        "id": 9152,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9802599847316742
+      },
+      {
+        "id": 9154,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.954965353012085
+      },
+      {
+        "id": 9170,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9880592823028564
+      },
+      {
+        "id": 9192,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9832996129989624
+      },
+      {
+        "id": 9225,
+        "sentence": "Y feliz cumpleaños a ti también.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5778411626815796
+      },
+      {
+        "id": 9326,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9218214154243469
+      },
+      {
+        "id": 9384,
+        "sentence": "Una mirada muy sexy",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.26310503482818604
+      },
+      {
+        "id": 9392,
+        "sentence": "Gracias super equipo.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.40179609258969623
+      },
+      {
+        "id": 9459,
+        "sentence": "Feliz cumpleaños, hermosa flaca.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5015547215938568
+      },
+      {
+        "id": 10261,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.028351366519928
+      },
+      {
+        "id": 10341,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9434258341789246
+      },
+      {
+        "id": 10356,
+        "sentence": "Buenos días, familia.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6539933085441589
+      },
+      {
+        "id": 10366,
+        "sentence": "Feliz lunes ya listo!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.18512850999832153
+      },
+      {
+        "id": 10367,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9506862163543701
+      },
+      {
+        "id": 10375,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9643973410129547
+      },
+      {
+        "id": 10389,
+        "sentence": "del espectáculo de las tardes.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3035445383616856
+      },
+      {
+        "id": 10438,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9899318516254425
+      },
+      {
+        "id": 10449,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9367974996566772
+      },
+      {
+        "id": 10464,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9655513763427734
+      },
+      {
+        "id": 10488,
+        "sentence": "Listo para mañana.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3606340487798055
+      },
+      {
+        "id": 10497,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9515194296836853
+      },
+      {
+        "id": 10539,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9027614593505859
+      },
+      {
+        "id": 10712,
+        "sentence": "a tu grupo este fin de semana",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3384350736935933
+      },
+      {
+        "id": 10735,
+        "sentence": "¡Listo para la semana!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3159626603126526
+      },
+      {
+        "id": 10741,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9579398930072784
+      },
+      {
+        "id": 10757,
+        "sentence": "Y ¿qué fue? 😂",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4484583675861359
+      },
+      {
+        "id": 10770,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9686338901519775
+      },
+      {
+        "id": 10834,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8944973945617676
+      },
+      {
+        "id": 10850,
+        "sentence": "¡Feliz y relajado domingo familia!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5952782034873962
+      },
+      {
+        "id": 11060,
+        "sentence": "¡Me encanta esta camiseta!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.474334458510081
+      },
+      {
+        "id": 11146,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9817670583724976
+      },
+      {
+        "id": 11154,
+        "sentence": "¡Feliz fin de semana familia!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6338223814964294
+      },
+      {
+        "id": 11167,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9773151874542236
+      },
+      {
+        "id": 11286,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9307166934013367
+      },
+      {
+        "id": 11297,
+        "sentence": "Una aplicación para dar a conocer tu negocio",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.07054087519645691
+      },
+      {
+        "id": 11315,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9627256393432617
+      },
+      {
+        "id": 11327,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9486627578735352
+      },
+      {
+        "id": 11370,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9889311790466309
+      },
+      {
+        "id": 11399,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0178134441375732
+      },
+      {
+        "id": 11466,
+        "sentence": "Esto es mega lindo 😻",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4277110993862152
+      },
+      {
+        "id": 11519,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9197264611721039
+      },
+      {
+        "id": 11528,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9981085062026978
+      },
+      {
+        "id": 11573,
+        "sentence": "from mí, por supuesto.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5698501467704773
+      },
+      {
+        "id": 11628,
+        "sentence": "Mira todo el hilo.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.23167288303375244
+      },
+      {
+        "id": 11650,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0020195841789246
+      },
+      {
+        "id": 11750,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9692216515541077
+      },
+      {
+        "id": 11821,
+        "sentence": "Seguro que no ¿qué?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.29040367603302003
+      },
+      {
+        "id": 11822,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9447466731071472
+      },
+      {
+        "id": 11827,
+        "sentence": "¿Funciona el intercambio de caras?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6759148836135864
+      },
+      {
+        "id": 11845,
+        "sentence": "Estos son goles 💯",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.25340906977653505
+      },
+      {
+        "id": 12024,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0060304999351501
+      },
+      {
+        "id": 12031,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9231374263763428
+      },
+      {
+        "id": 12047,
+        "sentence": "Ese anuncio de violencia doméstica 😟",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.17612002293268839
+      },
+      {
+        "id": 12069,
+        "sentence": "No habrá océano mañana 😔",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.28571462631225586
+      },
+      {
+        "id": 12071,
+        "sentence": "Necesito un día de chicas.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.44387370347976685
+      },
+      {
+        "id": 12091,
+        "sentence": "Ponlo en el pañuelo para el sueño.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.4783743719259899
+      },
+      {
+        "id": 12097,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9672116041183472
+      },
+      {
+        "id": 12131,
+        "sentence": "Esta nueva actualización confunde.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5259661376476288
+      },
+      {
+        "id": 12146,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9677380621433258
+      },
+      {
+        "id": 12200,
+        "sentence": "\"At least he died fighting.\" → \"Al menos murió luchando.\"",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5976859927177429
+      },
+      {
+        "id": 12229,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.915742814540863
+      },
+      {
+        "id": 12288,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9829799830913544
+      },
+      {
+        "id": 12301,
+        "sentence": "Después de comer carne seca de res.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.536857823530833
+      },
+      {
+        "id": 12395,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9219506978988647
+      },
+      {
+        "id": 12441,
+        "sentence": "My hobby? Eating.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6305478811264038
+      },
+      {
+        "id": 12554,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8546155095100403
+      },
+      {
+        "id": 12556,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9711544811725616
+      },
+      {
+        "id": 12652,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9808875322341919
+      },
+      {
+        "id": 12699,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9240421950817108
+      },
+      {
+        "id": 12712,
+        "sentence": "Que termine el semestre ya omg  →  Que acabe ya el semestre omg",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9069744518824986
+      },
+      {
+        "id": 12753,
+        "sentence": "buenas vibras, hijo.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7275283336639404
+      },
+      {
+        "id": 12774,
+        "sentence": "Siento que ya pasó Halloween.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3722192843755086
+      },
+      {
+        "id": 12794,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9856658577919006
+      },
+      {
+        "id": 12840,
+        "sentence": "Flu que baja panties → Flow that lowers panties",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9245133399963379
+      },
+      {
+        "id": 12866,
+        "sentence": "I hate bacon.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5830577611923218
+      },
+      {
+        "id": 12869,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9519059956073761
+      },
+      {
+        "id": 12878,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0020262598991394
+      },
+      {
+        "id": 12885,
+        "sentence": "It ain't that cool.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6105493903160095
+      },
+      {
+        "id": 12892,
+        "sentence": "Y ese trasero que mata.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3498778462409973
+      },
+      {
+        "id": 12903,
+        "sentence": "La época amerita un flashback ✨",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.13625120123227435
+      },
+      {
+        "id": 12904,
+        "sentence": "Quiero estar en un prom.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.14634308815002442
+      },
+      {
+        "id": 12908,
+        "sentence": "Que sea martes ya por favor.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2610925257205963
+      },
+      {
+        "id": 12909,
+        "sentence": "Sin condiciones como chiringa",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.44249297976493834
+      },
+      {
+        "id": 12914,
+        "sentence": "Mi fin de semana estuvo bien.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5886864960193634
+      },
+      {
+        "id": 12915,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.001201331615448
+      },
+      {
+        "id": 12916,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9611243307590485
+      },
+      {
+        "id": 12921,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.02023845911026
+      },
+      {
+        "id": 12923,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9935960471630096
+      },
+      {
+        "id": 12925,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9686638712882996
+      },
+      {
+        "id": 12938,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9573801159858704
+      },
+      {
+        "id": 12942,
+        "sentence": "ah, well, pues bye.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4908206701278687
+      },
+      {
+        "id": 12943,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.950473815202713
+      },
+      {
+        "id": 12945,
+        "sentence": "Eso no es gracioso.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3165797293186188
+      },
+      {
+        "id": 12951,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9832834601402283
+      },
+      {
+        "id": 12955,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9361826181411743
+      },
+      {
+        "id": 12962,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9475117623806
+      },
+      {
+        "id": 12965,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9202605485916138
+      },
+      {
+        "id": 12966,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9508577287197113
+      },
+      {
+        "id": 12969,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9595825970172882
+      },
+      {
+        "id": 12973,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9710111618041992
+      },
+      {
+        "id": 12974,
+        "sentence": "Eso es todos los días.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4685322841008504
+      },
+      {
+        "id": 12979,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.971231609582901
+      },
+      {
+        "id": 12988,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9845009446144104
+      },
+      {
+        "id": 13000,
+        "sentence": "¡What pain a back más esto!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5792217652002971
+      },
+      {
+        "id": 13005,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9635175466537476
+      },
+      {
+        "id": 13007,
+        "sentence": "Este fin de semana fue perfecto.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7907669246196747
+      },
+      {
+        "id": 13023,
+        "sentence": "¡Qué molesto este hipo!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4608924388885498
+      },
+      {
+        "id": 13029,
+        "sentence": "Ese examen, ¿qué demonios?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8300076822439829
+      },
+      {
+        "id": 13033,
+        "sentence": "¡Wow, eso es super!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7816234628359476
+      },
+      {
+        "id": 13039,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9690032005310059
+      },
+      {
+        "id": 13057,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9794309735298157
+      },
+      {
+        "id": 13059,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9483660459518433
+      },
+      {
+        "id": 13072,
+        "sentence": "La historia del mensaje grupal diario 🌟",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.35571716938699993
+      },
+      {
+        "id": 13084,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9566154181957245
+      },
+      {
+        "id": 13094,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9331311285495758
+      },
+      {
+        "id": 13117,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9748173654079437
+      },
+      {
+        "id": 13119,
+        "sentence": "Fue un esfuerzo en equipo.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5840811133384705
+      },
+      {
+        "id": 13120,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8610998392105103
+      },
+      {
+        "id": 13135,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9812895357608795
+      },
+      {
+        "id": 13137,
+        "sentence": "Check out mis otros tuits 😘",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3454137027263641
+      },
+      {
+        "id": 13143,
+        "sentence": "Tenemos que jugar de nuevo.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4569760859012604
+      },
+      {
+        "id": 13151,
+        "sentence": "Habla conmigo en el grupo :-)",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6526799499988556
+      },
+      {
+        "id": 13156,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.945000946521759
+      },
+      {
+        "id": 13158,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0134718418121338
+      },
+      {
+        "id": 13181,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9250141978263855
+      },
+      {
+        "id": 13182,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9867565929889679
+      },
+      {
+        "id": 13194,
+        "sentence": "deja que venga el día del mercado nacional",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5081847707430522
+      },
+      {
+        "id": 13205,
+        "sentence": "responde al grupo",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.658486008644104
+      },
+      {
+        "id": 13218,
+        "sentence": "Se me rompieron los leggings en clase.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.1699857200895037
+      },
+      {
+        "id": 13226,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8940583765506744
+      },
+      {
+        "id": 13231,
+        "sentence": "\"So Loca\" - Gigi",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3333333333333333
+      },
+      {
+        "id": 13233,
+        "sentence": "Necesito un descanso mental.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.28870072960853577
+      },
+      {
+        "id": 13254,
+        "sentence": "Cuando am sin resaca.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.46986475586891174
+      },
+      {
+        "id": 13283,
+        "sentence": "Saliendo del salón de belleza hoy...",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.405169149239858
+      },
+      {
+        "id": 13288,
+        "sentence": "La bella durmiente llámame... → Sleepin' Beauty, call me...",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.1108160853385924
+      },
+      {
+        "id": 13294,
+        "sentence": "¡Qué ricos son los naps! → How rich are naps!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9463845074176789
+      },
+      {
+        "id": 13298,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9411051571369171
+      },
+      {
+        "id": 13314,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9391503036022186
+      },
+      {
+        "id": 13343,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9347801208496094
+      },
+      {
+        "id": 13363,
+        "sentence": "Quiero tomar a siesta.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6186516284942627
+      },
+      {
+        "id": 13399,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8864436149597168
+      },
+      {
+        "id": 13400,
+        "sentence": "El mejor juego de FIFA con mucho.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.43607147676604135
+      },
+      {
+        "id": 13417,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9184987843036652
+      },
+      {
+        "id": 13424,
+        "sentence": "Siempre me quemo de extraño.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.46176445484161377
+      },
+      {
+        "id": 13427,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9923461675643921
+      },
+      {
+        "id": 13450,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9437454044818878
+      },
+      {
+        "id": 13456,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9384607672691345
+      },
+      {
+        "id": 13469,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8589220643043518
+      },
+      {
+        "id": 13487,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0109747052192688
+      },
+      {
+        "id": 13489,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8860325813293457
+      },
+      {
+        "id": 13509,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9655762612819672
+      },
+      {
+        "id": 13526,
+        "sentence": "Tengo ganas de desayuno brunch.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.44574007391929626
+      },
+      {
+        "id": 13528,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9592534005641937
+      },
+      {
+        "id": 13578,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9127673804759979
+      },
+      {
+        "id": 13595,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9600444436073303
+      },
+      {
+        "id": 13598,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8687118589878082
+      },
+      {
+        "id": 13625,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9593453109264374
+      },
+      {
+        "id": 13631,
+        "sentence": "I river por el río China.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0217572947343192
+      },
+      {
+        "id": 13633,
+        "sentence": "Mi cita de graduación.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.756200522184372
+      },
+      {
+        "id": 13636,
+        "sentence": "Alan es tan brutalmente honesto.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2633903443813324
+      },
+      {
+        "id": 13641,
+        "sentence": "¡Qué bonito tu atuendo!!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4757093886534373
+      },
+      {
+        "id": 13648,
+        "sentence": "My fotos de graduación dan pena.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.760139673948288
+      },
+      {
+        "id": 13649,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0068467259407043
+      },
+      {
+        "id": 13663,
+        "sentence": "Me abandonaste, perra.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6102706789970398
+      },
+      {
+        "id": 13665,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9742408990859985
+      },
+      {
+        "id": 13667,
+        "sentence": "Mi amor de infancia 😍",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4408801794052124
+      },
+      {
+        "id": 13669,
+        "sentence": "Extraño el fútbol demasiado.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5829268395900726
+      },
+      {
+        "id": 13671,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9278410077095032
+      },
+      {
+        "id": 13680,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9777213037014008
+      },
+      {
+        "id": 13687,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9884843826293945
+      },
+      {
+        "id": 13688,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9301796555519104
+      },
+      {
+        "id": 13694,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9536945819854736
+      },
+      {
+        "id": 13700,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.98759725689888
+      },
+      {
+        "id": 13705,
+        "sentence": "¡Qué llamada al azar!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5388663212458293
+      },
+      {
+        "id": 13708,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9605457484722137
+      },
+      {
+        "id": 13709,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9176438450813293
+      },
+      {
+        "id": 13727,
+        "sentence": "La semana del infierno espera a mí.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8633244931697845
+      },
+      {
+        "id": 13730,
+        "sentence": "¡Qué molesto. ¡Callate!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6866866648197174
+      },
+      {
+        "id": 13739,
+        "sentence": "Lanzar 🔙 a la fuga",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.14870402812957764
+      },
+      {
+        "id": 13746,
+        "sentence": "¿Quién está en el océano?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.31349395513534545
+      },
+      {
+        "id": 13749,
+        "sentence": "Quiero ir a Busch Gardens.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.250270289182663
+      },
+      {
+        "id": 13760,
+        "sentence": "Preparada para ver películas todo el día",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.49746778181621004
+      },
+      {
+        "id": 13766,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9500867128372192
+      },
+      {
+        "id": 13788,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9267184138298035
+      },
+      {
+        "id": 13793,
+        "sentence": "These little canciones are very straightforward.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.739289379119873
+      },
+      {
+        "id": 13822,
+        "sentence": "Con cualquier enfermedad, realmente",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3093433856964111
+      },
+      {
+        "id": 13851,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9391829073429108
+      },
+      {
+        "id": 13873,
+        "sentence": "* inglés * inglés * inglés",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.08609928687413533
+      },
+      {
+        "id": 13902,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9716837406158447
+      },
+      {
+        "id": 13909,
+        "sentence": "There sobran (Spanish) those ran (English) that son (Spanish) then.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.2458923697471618
+      },
+      {
+        "id": 13930,
+        "sentence": "Estás loco. La comida gratis gana.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7055477797985077
+      },
+      {
+        "id": 13946,
+        "sentence": "\"He dio tu declinación ..\"",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5140712360541027
+      },
+      {
+        "id": 13961,
+        "sentence": "Voy a estudiar y adiós.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2853135883808136
+      },
+      {
+        "id": 13987,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0347203016281128
+      },
+      {
+        "id": 13998,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9790469408035278
+      },
+      {
+        "id": 14005,
+        "sentence": "Pero que sea con discreción.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.19357089201609293
+      },
+      {
+        "id": 14021,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9718067944049835
+      },
+      {
+        "id": 14022,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9802277088165283
+      },
+      {
+        "id": 14059,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9376022815704346
+      },
+      {
+        "id": 14068,
+        "sentence": "pero tengo el domingo libre 😂",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.11777748664220174
+      },
+      {
+        "id": 14080,
+        "sentence": "hahaha estás crazy.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3183121085166931
+      },
+      {
+        "id": 14081,
+        "sentence": "jajajaja claro claro",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.21192500988642374
+      },
+      {
+        "id": 14082,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9528339207172394
+      },
+      {
+        "id": 14091,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9505130052566528
+      },
+      {
+        "id": 14109,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0097396969795227
+      },
+      {
+        "id": 14137,
+        "sentence": "Y ese trasero que mata.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.350953072309494
+      },
+      {
+        "id": 14162,
+        "sentence": "Mi nueva portada está bien exótica.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2978261581489018
+      },
+      {
+        "id": 14171,
+        "sentence": "Mira mi otro tuit 💕",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.251888108253479
+      },
+      {
+        "id": 14178,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.937787264585495
+      },
+      {
+        "id": 14197,
+        "sentence": "Mi bebé tiene problemas.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5925809741020203
+      },
+      {
+        "id": 14203,
+        "sentence": "Finalmente en mi cama. 🙌",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.34462928771972656
+      },
+      {
+        "id": 14214,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9363380670547485
+      },
+      {
+        "id": 14222,
+        "sentence": "Cómo dormiste tan ricooooo",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5665272176265717
+      },
+      {
+        "id": 14224,
+        "sentence": "Necesito un compañero para la playa.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.19618050257364908
+      },
+      {
+        "id": 14243,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9764333367347717
+      },
+      {
+        "id": 14249,
+        "sentence": ": Problemas de cara de perra",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5591384129864829
+      },
+      {
+        "id": 14250,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9168263971805573
+      },
+      {
+        "id": 14254,
+        "sentence": "You are a showwwwwww.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7226882378260294
+      },
+      {
+        "id": 14266,
+        "sentence": "Y quizás un tatuaje",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.31108394265174866
+      },
+      {
+        "id": 14267,
+        "sentence": "Gaby en la puerta de entrada → Gaby at the gate",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.116557627916336
+      },
+      {
+        "id": 14271,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9943826198577881
+      },
+      {
+        "id": 14272,
+        "sentence": "\"I su pelo\" outside.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7028008699417114
+      },
+      {
+        "id": 14278,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9718780815601349
+      },
+      {
+        "id": 14282,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9377854764461517
+      },
+      {
+        "id": 14289,
+        "sentence": "¡Dos luchas!! ¡Lo peor!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5306016206741333
+      },
+      {
+        "id": 14299,
+        "sentence": "The best ever puñeta.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5095368921756744
+      },
+      {
+        "id": 14300,
+        "sentence": "Te han convertido, Dios.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3389806052049001
+      },
+      {
+        "id": 14310,
+        "sentence": "Indy, the flow girl",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6559973359107971
+      },
+      {
+        "id": 14311,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9780320227146149
+      },
+      {
+        "id": 14322,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0334511995315552
+      },
+      {
+        "id": 14327,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9880115389823914
+      },
+      {
+        "id": 14335,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9630146026611328
+      },
+      {
+        "id": 14351,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8382135033607483
+      },
+      {
+        "id": 14355,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0231298208236694
+      },
+      {
+        "id": 14357,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9929624795913696
+      },
+      {
+        "id": 14362,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9085144996643066
+      },
+      {
+        "id": 14378,
+        "sentence": "Com cab, estas complicaciones son la cabrona.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.3618102471033733
+      },
+      {
+        "id": 14379,
+        "sentence": "Lea el otro tuit.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3319583535194397
+      },
+      {
+        "id": 14395,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9413642287254333
+      },
+      {
+        "id": 14407,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9921501874923706
+      },
+      {
+        "id": 14415,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9521114528179169
+      },
+      {
+        "id": 14424,
+        "sentence": "\"Esto tiene que ser falso.\"",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.36257874965667725
+      },
+      {
+        "id": 14426,
+        "sentence": "Es lo mejor.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3097828427950541
+      },
+      {
+        "id": 14444,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9296263456344604
+      },
+      {
+        "id": 14450,
+        "sentence": "Viaje por carretera improvisado.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6075559258460999
+      },
+      {
+        "id": 14467,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.924465537071228
+      },
+      {
+        "id": 14469,
+        "sentence": "¡Que disfrutes tus vacaciones!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5069732964038849
+      },
+      {
+        "id": 14516,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.929174393415451
+      },
+      {
+        "id": 14528,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9686749577522278
+      },
+      {
+        "id": 14539,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.968941330909729
+      },
+      {
+        "id": 14547,
+        "sentence": "Spanish: ¡En el espectáculo de Shamu!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5691326814038413
+      },
+      {
+        "id": 14548,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9192329049110413
+      },
+      {
+        "id": 14551,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9512393176555634
+      },
+      {
+        "id": 14555,
+        "sentence": "Te amo!! Onto",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5753569006919861
+      },
+      {
+        "id": 14557,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9328238368034363
+      },
+      {
+        "id": 14561,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9255280196666718
+      },
+      {
+        "id": 14567,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9544302821159363
+      },
+      {
+        "id": 14582,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.897904247045517
+      },
+      {
+        "id": 14587,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9428731501102448
+      },
+      {
+        "id": 14604,
+        "sentence": "Pero bien negro!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2853713631629944
+      },
+      {
+        "id": 14625,
+        "sentence": "Buenos días, ¡Sunshine! !!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3179450511932373
+      },
+      {
+        "id": 14627,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9736903309822083
+      },
+      {
+        "id": 14640,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9038322865962982
+      },
+      {
+        "id": 14643,
+        "sentence": "¡Buen provecho, bebé!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.590546727180481
+      },
+      {
+        "id": 14647,
+        "sentence": "Envíame tu correo electrónico.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5667896270751953
+      },
+      {
+        "id": 14693,
+        "sentence": "¡Fuera las Nenas!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4471276938915253
+      },
+      {
+        "id": 14707,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9413734674453735
+      },
+      {
+        "id": 14717,
+        "sentence": "Identidades me matarán.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5819481876161363
+      },
+      {
+        "id": 14724,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9478138089179993
+      },
+      {
+        "id": 14728,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9420769512653351
+      },
+      {
+        "id": 14731,
+        "sentence": "Halloween se ve bien.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4067312777042389
+      },
+      {
+        "id": 14737,
+        "sentence": "No motives con caca.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7927913963794708
+      },
+      {
+        "id": 14747,
+        "sentence": "Estoy muy para tired.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6141120791435242
+      },
+      {
+        "id": 14748,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.907787561416626
+      },
+      {
+        "id": 14752,
+        "sentence": "Dentro fuera está bien buena.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.43731329838434857
+      },
+      {
+        "id": 14753,
+        "sentence": "Ignorance at its finest.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.30779786705970763
+      },
+      {
+        "id": 14766,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9634784460067749
+      },
+      {
+        "id": 14768,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9547028839588165
+      },
+      {
+        "id": 14779,
+        "sentence": "Quiero puntos de iones.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4904308319091797
+      },
+      {
+        "id": 14823,
+        "sentence": "¡Soy un guerrero!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4025859534740448
+      },
+      {
+        "id": 14847,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9318146109580994
+      },
+      {
+        "id": 14912,
+        "sentence": "¡Buenos días Zombers!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5769879817962646
+      },
+      {
+        "id": 14997,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9226161539554596
+      },
+      {
+        "id": 15128,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8940203487873077
+      },
+      {
+        "id": 15130,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9151635468006134
+      },
+      {
+        "id": 15133,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9570647478103638
+      },
+      {
+        "id": 15142,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9371873736381531
+      },
+      {
+        "id": 15143,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9677242040634155
+      },
+      {
+        "id": 15146,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.973941832780838
+      },
+      {
+        "id": 15147,
+        "sentence": "Mi familia es loca y genial.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.16947893159730093
+      },
+      {
+        "id": 15148,
+        "sentence": "Tengo un crush contigo.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3341265519460042
+      },
+      {
+        "id": 15151,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9474292397499084
+      },
+      {
+        "id": 15157,
+        "sentence": "Almighty / Cuentas de ahorro",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": -5.960464477539063e-08
+      },
+      {
+        "id": 15159,
+        "sentence": "Mi vida necesita un viaje por carretera.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2679542303085327
+      },
+      {
+        "id": 15173,
+        "sentence": "Mi ánimo es bipolar.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.31235702633857726
+      },
+      {
+        "id": 15174,
+        "sentence": "Yo siempre estoy activo.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2030282735824585
+      },
+      {
+        "id": 15175,
+        "sentence": "Estoy muy activo hoy.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4196915864944458
+      },
+      {
+        "id": 15177,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9891639351844788
+      },
+      {
+        "id": 15184,
+        "sentence": "Le daría al \"¿Qué blos?\"",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.4351066768169403
+      },
+      {
+        "id": 15215,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9651141166687012
+      },
+      {
+        "id": 15216,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9669081270694733
+      },
+      {
+        "id": 15218,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9636945128440857
+      },
+      {
+        "id": 15219,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8956572413444519
+      },
+      {
+        "id": 15220,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9910534918308258
+      },
+      {
+        "id": 15223,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8909728825092316
+      },
+      {
+        "id": 15231,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9944143891334534
+      },
+      {
+        "id": 15757,
+        "sentence": "Si quiero, amigo. ; b",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.39533318281173707
+      },
+      {
+        "id": 15773,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9371803998947144
+      },
+      {
+        "id": 15776,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9552643597126007
+      },
+      {
+        "id": 15779,
+        "sentence": "Pero ya buenas noches 😝",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2745593190193176
+      },
+      {
+        "id": 15787,
+        "sentence": "Me gusta andar por la sierra.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.482457629271916
+      },
+      {
+        "id": 15790,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.964511513710022
+      },
+      {
+        "id": 15848,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9223777055740356
+      },
+      {
+        "id": 16686,
+        "sentence": "De nada, bro! Lol",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.42166619300842284
+      },
+      {
+        "id": 16701,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.90552818775177
+      },
+      {
+        "id": 16714,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8867383003234863
+      },
+      {
+        "id": 16732,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8964323699474335
+      },
+      {
+        "id": 16841,
+        "sentence": "Sin no sirves para cantar lol",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.18850038448969522
+      },
+      {
+        "id": 17601,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9859715402126312
+      },
+      {
+        "id": 17606,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.982894092798233
+      },
+      {
+        "id": 17623,
+        "sentence": "Tragando tamales en clase lol",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.22338701486587526
+      },
+      {
+        "id": 17630,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9922980070114136
+      },
+      {
+        "id": 17644,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0095269680023193
+      },
+      {
+        "id": 17660,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0234836339950562
+      },
+      {
+        "id": 17664,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9687995910644531
+      },
+      {
+        "id": 17668,
+        "sentence": "Ella estaba toda emocionada y tal.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5178411262375968
+      },
+      {
+        "id": 17672,
+        "sentence": "Toda mongola y mierda",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3246700167655945
+      },
+      {
+        "id": 17675,
+        "sentence": "And incidentally raise the eyebrows.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.70760178565979
+      },
+      {
+        "id": 17691,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9712786078453064
+      },
+      {
+        "id": 17701,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9977153837680817
+      },
+      {
+        "id": 17711,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9943728744983673
+      },
+      {
+        "id": 17737,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.967363178730011
+      },
+      {
+        "id": 17742,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0029683709144592
+      },
+      {
+        "id": 17752,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0003510117530823
+      },
+      {
+        "id": 17754,
+        "sentence": "Ya estás lol",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.415092666943868
+      },
+      {
+        "id": 17758,
+        "sentence": "jajaja ya estás y claro.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5281703412532807
+      },
+      {
+        "id": 17763,
+        "sentence": "Pero las cosas suceden",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.616459310054779
+      },
+      {
+        "id": 17765,
+        "sentence": "Comer un buen posole como debe ser",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7087745269139608
+      },
+      {
+        "id": 17887,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9094913303852081
+      },
+      {
+        "id": 17919,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9873558580875397
+      },
+      {
+        "id": 17972,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9911800920963287
+      },
+      {
+        "id": 17983,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9277268350124359
+      },
+      {
+        "id": 18046,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0100957751274109
+      },
+      {
+        "id": 18080,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.892402857542038
+      },
+      {
+        "id": 18088,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9161920249462128
+      },
+      {
+        "id": 18113,
+        "sentence": "Ya mañana lol",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.47752155860265094
+      },
+      {
+        "id": 18171,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9522669911384583
+      },
+      {
+        "id": 18894,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0449573993682861
+      },
+      {
+        "id": 18905,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9426881670951843
+      },
+      {
+        "id": 18917,
+        "sentence": "It's foggy outside.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.45151503880818683
+      },
+      {
+        "id": 18920,
+        "sentence": "¡Qué gran gol!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7315530180931091
+      },
+      {
+        "id": 18921,
+        "sentence": "No me gusta el mole.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5731083154678345
+      },
+      {
+        "id": 18922,
+        "sentence": "No me gusta el menudo.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9282314976056417
+      },
+      {
+        "id": 18926,
+        "sentence": "¡Ese nino es cuadrado!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.564631998538971
+      },
+      {
+        "id": 18949,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.990803986787796
+      },
+      {
+        "id": 18956,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.957375705242157
+      },
+      {
+        "id": 19191,
+        "sentence": "Sí, ya te conozco.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5738851964473725
+      },
+      {
+        "id": 19213,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9758985340595245
+      },
+      {
+        "id": 19249,
+        "sentence": "Pero cayada gané! Hahaha",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.21023587584495546
+      },
+      {
+        "id": 19270,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9708387553691864
+      },
+      {
+        "id": 19280,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9065605103969574
+      },
+      {
+        "id": 19298,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9195744395256042
+      },
+      {
+        "id": 19373,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9643639624118805
+      },
+      {
+        "id": 19843,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9429850280284882
+      },
+      {
+        "id": 19893,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9990175664424896
+      },
+      {
+        "id": 19904,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9843187928199768
+      },
+      {
+        "id": 19970,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.0175403952598572
+      },
+      {
+        "id": 19988,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9874906539916992
+      },
+      {
+        "id": 20012,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9657803773880005
+      },
+      {
+        "id": 20022,
+        "sentence": "Yo me aguanto lol.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.17124319076538086
+      },
+      {
+        "id": 20058,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.970885306596756
+      },
+      {
+        "id": 20061,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9108877182006836
+      },
+      {
+        "id": 20069,
+        "sentence": "Fue un entrenamiento firme :)",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3657563229401906
+      },
+      {
+        "id": 20080,
+        "sentence": "No te creo, lol.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.43604806065559387
+      },
+      {
+        "id": 20088,
+        "sentence": "¿Mojemos al perro?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6257364153862
+      },
+      {
+        "id": 20565,
+        "sentence": "Switches:",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.9496427178382874
+      },
+      {
+        "id": 20665,
+        "sentence": "¡No lo sabía!",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.43300037980079653
+      },
+      {
+        "id": 20742,
+        "sentence": "El rey ha pinchado la vela.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8539021611213684
+      }
+    ]
+  }
+}

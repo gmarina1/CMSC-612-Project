@@ -1,0 +1,78 @@
+{
+  "15": {
+    "source": "😂😂 “ : “ : Por favor baby rip me right out of my dolce 😏🎧 ” tato 😎😏 ”",
+    "switches": [
+      {
+        "primary_token": "For",
+        "switched_token": "Por"
+      },
+      {
+        "primary_token": "Favor",
+        "switched_token": "favor"
+      }
+    ]
+  },
+  "26": {
+    "source": "I just want to slap my self jaja stop it Alejandra stop it",
+    "switches": [
+      {
+        "primary_token": "Laughter",
+        "switched_token": "jaja"
+      }
+    ]
+  },
+  "290": {
+    "source": "only if u get on the bungiee jump sino no invito al rodeo jajajaja",
+    "switches": [
+      {
+        "primary_token": "Chinese",
+        "switched_token": "sino"
+      },
+      {
+        "primary_token": "No",
+        "switched_token": "no"
+      },
+      {
+        "primary_token": "Invitation",
+        "switched_token": "invito"
+      },
+      {
+        "primary_token": "all",
+        "switched_token": "al"
+      },
+      {
+        "primary_token": "Rodeo",
+        "switched_token": "rodeo"
+      },
+      {
+        "primary_token": "jajajaja (laughing in Spanish)",
+        "switched_token": "jajajaja"
+      }
+    ]
+  },
+  "292": {
+    "source": "I gave my cook off ticket too my sister jajaja traigo wevaaa al mil .",
+    "switches": [
+      {
+        "primary_token": "jajaja (laughing sound in some Latin American languages)",
+        "switched_token": "jajaja"
+      },
+      {
+        "primary_token": "I bring",
+        "switched_token": "traigo"
+      },
+      {
+        "primary_token": "we very much",
+        "switched_token": "wevaaa"
+      },
+      {
+        "primary_token": "all",
+        "switched_token": "al"
+      },
+      {
+        "primary_token": "mile",
+        "switched_token": "mil"
+      }
+    ]
+  }
+}

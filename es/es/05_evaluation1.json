@@ -1,0 +1,178 @@
+{
+  "language_pair": "es-en",
+  "generated_file": "/content/drive/MyDrive/cs_pipeline/es/04_generated.jsonl",
+  "valid_only": true,
+  "saer_form_term": true,
+  "n_sentences": 19,
+  "ids": [
+    87,
+    329,
+    5240,
+    5297,
+    6860,
+    8301,
+    12885,
+    12962,
+    13231,
+    13363,
+    13648,
+    13680,
+    13746,
+    14271,
+    14415,
+    14424,
+    15147,
+    17623,
+    19970
+  ],
+  "original": {
+    "cmi": 27.017542105263157,
+    "spf": 0.3999998947368421
+  },
+  "conditions": {
+    "Generated": {
+      "cmi": 0.0,
+      "cmi_diff": -27.017542105263157,
+      "spf": 0.0,
+      "spf_diff": -0.3999998947368421,
+      "saer": 0.8747618524203623
+    }
+  },
+  "per_sentence": {
+    "Generated": [
+      {
+        "id": 87,
+        "sentence": "Spanish: Today me feel good, señor.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.674037516117096
+      },
+      {
+        "id": 329,
+        "sentence": "Actually, sí jajaja :).",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.42160987854003906
+      },
+      {
+        "id": 5240,
+        "sentence": "Le would the MVP to Robertson.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6391516029834747
+      },
+      {
+        "id": 5297,
+        "sentence": "¿Mejor? ¿Estás high?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5276414752006531
+      },
+      {
+        "id": 6860,
+        "sentence": "I dips de la Hacienda.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3592673659324646
+      },
+      {
+        "id": 8301,
+        "sentence": "Estilo con jeans camisa David Bisbal -> Style by jeans camisa David Bisbal",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 1.1263900101184845
+      },
+      {
+        "id": 12885,
+        "sentence": "No es tan cool.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.43547940254211426
+      },
+      {
+        "id": 12962,
+        "sentence": "We replace the English \"Haha\" with the Spanish equivalent \"jajaja\" as requested. We also swap \"how\" with \"qué\" and \"cute\" with \"lindo\" to reflect the intended sentiment. The punctuation remains the same in both languages.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 6.1346376438935595
+      },
+      {
+        "id": 13231,
+        "sentence": "\"So Loca\" - Gigi",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.3333333333333333
+      },
+      {
+        "id": 13363,
+        "sentence": "Quiero tomar una nap.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.570867508649826
+      },
+      {
+        "id": 13648,
+        "sentence": "My pictures de senior dan pena en inglés.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7707023084163666
+      },
+      {
+        "id": 13680,
+        "sentence": "I un trip por road.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8458517591158549
+      },
+      {
+        "id": 13746,
+        "sentence": "¿Who is in el ocean?",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.5418958067893982
+      },
+      {
+        "id": 14271,
+        "sentence": "Plaza Carolina es the best centro comercial.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.49163709084192914
+      },
+      {
+        "id": 14415,
+        "sentence": "Spanish: War heads are la life 👅",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.6820616722106934
+      },
+      {
+        "id": 14424,
+        "sentence": "\"Esto tiene que ser falso.\"  → \"This has to be fake.\"",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.7064931392669678
+      },
+      {
+        "id": 15147,
+        "sentence": "My familia es crazy y cool.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.29617001329149517
+      },
+      {
+        "id": 17623,
+        "sentence": "Swallowing tamales in clase lol",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.2390545129776001
+      },
+      {
+        "id": 19970,
+        "sentence": "Spanish: The primera calle hit firm too.",
+        "cmi": 0.0,
+        "spf": 0.0,
+        "saer": 0.8241931557655334
+      }
+    ]
+  }
+}

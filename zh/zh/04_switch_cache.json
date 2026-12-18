@@ -1,0 +1,38 @@
+{
+  "0": {
+    "source": "我刚刚开始record",
+    "switches": [
+      {
+        "primary_token": "记录",
+        "switched_token": "record"
+      }
+    ]
+  },
+  "1": {
+    "source": "嗯hello我的名字叫徐妍",
+    "switches": [
+      {
+        "primary_token": "你好",
+        "switched_token": "hello"
+      }
+    ]
+  },
+  "79": {
+    "source": "他的imagination is so good",
+    "switches": [
+      {
+        "primary_token": "His",
+        "switched_token": "他的"
+      }
+    ]
+  },
+  "2120": {
+    "source": "so I'm quite interested learn about nature language and processing自然语言处理",
+    "switches": [
+      {
+        "primary_token": "Natural Language Processing",
+        "switched_token": "自然语言处理"
+      }
+    ]
+  }
+}
